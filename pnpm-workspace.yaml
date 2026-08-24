@@ -1,0 +1,12 @@
+packages:
+  - 'apps/*'
+
+# pnpm 11 no ejecuta scripts de instalación salvo autorización explícita.
+# esbuild es imprescindible para el build de Angular; el resto son opcionales
+# pero sin declararlos el install termina con error.
+allowBuilds:
+  '@parcel/watcher': true
+  esbuild: true
+  lmdb: true
+  msgpackr-extract: true
+  unrs-resolver: true
